@@ -1,0 +1,14 @@
+/Users/swaroopreddyvudumula/Desktop/springboot-oauth-jsp/src/main/java/com/example/app/repository/RoleRepository.java
+/Users/swaroopreddyvudumula/Desktop/springboot-oauth-jsp/src/main/java/com/example/app/controller/ApiController.java
+/Users/swaroopreddyvudumula/Desktop/springboot-oauth-jsp/src/main/java/com/example/app/model/Role.java
+/Users/swaroopreddyvudumula/Desktop/springboot-oauth-jsp/src/main/java/com/example/app/config/DataInitializer.java
+/Users/swaroopreddyvudumula/Desktop/springboot-oauth-jsp/src/main/java/com/example/app/config/SecurityConfig.java
+/Users/swaroopreddyvudumula/Desktop/springboot-oauth-jsp/src/main/java/com/example/app/controller/HomeController.java
+/Users/swaroopreddyvudumula/Desktop/springboot-oauth-jsp/src/main/java/com/example/app/repository/MachineRepository.java
+/Users/swaroopreddyvudumula/Desktop/springboot-oauth-jsp/src/main/java/com/example/app/Application.java
+/Users/swaroopreddyvudumula/Desktop/springboot-oauth-jsp/src/main/java/com/example/app/controller/OAuthController.java
+/Users/swaroopreddyvudumula/Desktop/springboot-oauth-jsp/src/main/java/com/example/app/model/User.java
+/Users/swaroopreddyvudumula/Desktop/springboot-oauth-jsp/src/main/java/com/example/app/service/UserService.java
+/Users/swaroopreddyvudumula/Desktop/springboot-oauth-jsp/src/main/java/com/example/app/repository/UserRepository.java
+/Users/swaroopreddyvudumula/Desktop/springboot-oauth-jsp/src/main/java/com/example/app/model/UserRole.java
+/Users/swaroopreddyvudumula/Desktop/springboot-oauth-jsp/src/main/java/com/example/app/model/Machine.java

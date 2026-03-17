@@ -1,0 +1,14 @@
+com/example/app/model/Role.class
+com/example/app/config/DataInitializer.class
+com/example/app/controller/ApiController.class
+com/example/app/model/User.class
+com/example/app/repository/RoleRepository.class
+com/example/app/config/SecurityConfig.class
+com/example/app/controller/HomeController.class
+com/example/app/Application.class
+com/example/app/repository/MachineRepository.class
+com/example/app/controller/OAuthController.class
+com/example/app/model/UserRole.class
+com/example/app/service/UserService.class
+com/example/app/model/Machine.class
+com/example/app/repository/UserRepository.class

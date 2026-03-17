@@ -1,0 +1,7 @@
+package com.example.app.repository;
+import com.example.app.model.Role;
+import org.springframework.data.jpa.repository.JpaRepository;
+import java.util.Optional;
+public interface RoleRepository extends JpaRepository<Role,Long> {
+  Optional<Role> findByKeyName(String keyName);
+}
